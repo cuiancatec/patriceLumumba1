@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="pt" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escola Ensino Básico Patrice Lumumba</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;family=Fredoka+One&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    .font-display { font-family: 'Fredoka One', cursive; }
+    .font-body { font-family: 'Nunito', sans-serif; }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .animate-float { animation: float 3s ease-in-out infinite; }
+    .animate-slide-in { animation: slideIn 0.6s ease-out forwards; }
+    
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+    
+    .gradient-text {
+      background: linear-gradient(135deg, #1e40af, #7c3aed);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    .hero-pattern {
+      background-color: #1e3a8a;
+      background-image: 
+        radial-gradient(circle at 20% 50%, rgba(124, 58, 237, 0.3) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(59, 130, 246, 0.3) 0%, transparent 50%),
+        radial-gradient(circle at 40% 80%, rgba(167, 139, 250, 0.2) 0%, transparent 50%);
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full font-body">
+  <div id="app-wrapper" class="w-full h-full overflow-auto bg-slate-50"><!-- Header -->
+   <header class="hero-pattern text-white py-6 px-4 sticky top-0 z-50 shadow-lg">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+     <div class="flex items-center gap-4">
+      <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-lg animate-float">
+       <svg viewbox="0 0 64 64" class="w-12 h-12"><circle cx="32" cy="32" r="28" fill="#fbbf24" /> <path d="M32 12 L36 24 H28 Z" fill="#1e40af" /> <rect x="28" y="24" width="8" height="20" fill="#1e40af" /> <circle cx="32" cy="48" r="6" fill="#1e40af" /> <path d="M20 30 Q32 20 44 30" stroke="#1e40af" stroke-width="3" fill="none" />
+       </svg>
+      </div>
+      <div>
+       <h1 id="school-name" class="font-display text-2xl md:text-3xl tracking-wide">Escola Ensino Básico Patrice Lumumba</h1>
+       <p id="school-slogan" class="text-amber-300 text-sm md:text-base font-semibold">Educando para o Futuro 📚</p>
+      </div>
+     </div>
+     <nav class="hidden md:flex gap-6"><a href="#inicio" class="hover:text-amber-300 transition-colors font-semibold">Início</a> <a href="#sobre" class="hover:text-amber-300 transition-colors font-semibold">Sobre</a> <a href="#niveis" class="hover:text-amber-300 transition-colors font-semibold">Níveis</a> <a href="#contato" class="hover:text-amber-300 transition-colors font-semibold">Contato</a>
+     </nav>
+    </div>
+   </header><!-- Hero Section -->
+   <section id="inicio" class="hero-pattern text-white py-20 px-4">
+    <div class="max-w-6xl mx-auto text-center">
+     <div class="animate-slide-in">
+      <h2 id="welcome-title" class="font-display text-4xl md:text-6xl mb-6">Bem-vindos à Nossa Escola! 🎓</h2>
+      <p id="welcome-text" class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto mb-10 leading-relaxed">Uma instituição dedicada à formação integral de crianças e jovens do 1º ao 9º ano, preparando cidadãos conscientes e preparados para os desafios do futuro.</p>
+      <div class="flex flex-wrap justify-center gap-4"><a href="#niveis" class="bg-amber-400 hover:bg-amber-500 text-blue-900 font-bold py-4 px-8 rounded-full transition-all transform hover:scale-105 shadow-lg"> Nossos Níveis 📖 </a> <a href="#contato" class="bg-white/20 hover:bg-white/30 backdrop-blur text-white font-bold py-4 px-8 rounded-full transition-all border-2 border-white/50"> Fale Conosco 💬 </a>
+      </div>
+     </div><!-- Stats -->
+     <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16">
+      <div class="bg-white/10 backdrop-blur rounded-2xl p-6">
+       <div class="text-4xl font-display text-amber-300">
+        9
+       </div>
+       <div class="text-blue-100">
+        Anos de Ensino
+       </div>
+      </div>
+      <div class="bg-white/10 backdrop-blur rounded-2xl p-6">
+       <div class="text-4xl font-display text-amber-300">
+        500+
+       </div>
+       <div class="text-blue-100">
+        Alunos
+       </div>
+      </div>
+      <div class="bg-white/10 backdrop-blur rounded-2xl p-6">
+       <div class="text-4xl font-display text-amber-300">
+        30+
+       </div>
+       <div class="text-blue-100">
+        Professores
+       </div>
+      </div>
+      <div class="bg-white/10 backdrop-blur rounded-2xl p-6">
+       <div class="text-4xl font-display text-amber-300">
+        25
+       </div>
+       <div class="text-blue-100">
+        Anos de História
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Sobre Section -->
+   <section id="sobre" class="py-20 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+     <h2 class="font-display text-4xl text-center gradient-text mb-4">Sobre Nossa Escola 🏫</h2>
+     <p class="text-gray-500 text-center mb-12 text-lg">Conheça nossa história e missão</p>
+     <div class="grid md:grid-cols-3 gap-8">
+      <div class="card-hover bg-gradient-to-br from-blue-50 to-purple-50 rounded-3xl p-8 text-center border border-blue-100">
+       <div class="w-20 h-20 bg-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg"><span class="text-4xl">🎯</span>
+       </div>
+       <h3 class="font-display text-2xl text-blue-800 mb-4">Missão</h3>
+       <p class="text-gray-600 leading-relaxed">Proporcionar uma educação de qualidade, formando cidadãos críticos, criativos e comprometidos com a construção de uma Guiné-Bissau melhor.</p>
+      </div>
+      <div class="card-hover bg-gradient-to-br from-amber-50 to-orange-50 rounded-3xl p-8 text-center border border-amber-100">
+       <div class="w-20 h-20 bg-amber-500 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg"><span class="text-4xl">👁️</span>
+       </div>
+       <h3 class="font-display text-2xl text-amber-700 mb-4">Visão</h3>
+       <p class="text-gray-600 leading-relaxed">Ser reconhecida como a melhor escola de ensino básico em Bissau, promovendo excelência educacional e desenvolvimento humano.</p>
+      </div>
+      <div class="card-hover bg-gradient-to-br from-green-50 to-teal-50 rounded-3xl p-8 text-center border border-green-100">
+       <div class="w-20 h-20 bg-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg"><span class="text-4xl">💎</span>
+       </div>
+       <h3 class="font-display text-2xl text-green-700 mb-4">Valores</h3>
+       <p class="text-gray-600 leading-relaxed">Respeito, responsabilidade, solidariedade, honestidade, tolerância e compromisso com a aprendizagem contínua.</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Níveis de Ensino -->
+   <section id="niveis" class="py-20 px-4 bg-gradient-to-b from-slate-50 to-blue-50">
+    <div class="max-w-6xl mx-auto">
+     <h2 class="font-display text-4xl text-center gradient-text mb-4">Níveis de Ensino 📚</h2>
+     <p class="text-gray-500 text-center mb-12 text-lg">Do 1º ao 9º ano com excelência</p>
+     <div class="grid md:grid-cols-3 gap-8"><!-- 1º Ciclo -->
+      <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-xl">
+       <div class="h-4 bg-gradient-to-r from-pink-400 to-rose-500"></div>
+       <div class="p-8">
+        <div class="w-16 h-16 bg-pink-100 rounded-2xl flex items-center justify-center mb-6"><span class="text-3xl">🌸</span>
+        </div>
+        <h3 class="font-display text-2xl text-gray-800 mb-2">1º Ciclo</h3>
+        <p class="text-pink-500 font-semibold mb-4">1ª à 4ª Classe</p>
+        <ul class="space-y-3 text-gray-600">
+         <li class="flex items-center gap-2"><span class="text-pink-400">✓</span> Alfabetização</li>
+         <li class="flex items-center gap-2"><span class="text-pink-400">✓</span> Matemática Básica</li>
+         <li class="flex items-center gap-2"><span class="text-pink-400">✓</span> Meio Ambiente</li>
+         <li class="flex items-center gap-2"><span class="text-pink-400">✓</span> Artes e Música</li>
+        </ul>
+       </div>
+      </div><!-- 2º Ciclo -->
+      <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-xl">
+       <div class="h-4 bg-gradient-to-r from-blue-400 to-indigo-500"></div>
+       <div class="p-8">
+        <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6"><span class="text-3xl">📘</span>
+        </div>
+        <h3 class="font-display text-2xl text-gray-800 mb-2">2º Ciclo</h3>
+        <p class="text-blue-500 font-semibold mb-4">5ª à 6ª Classe</p>
+        <ul class="space-y-3 text-gray-600">
+         <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> Língua Portuguesa</li>
+         <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> Matemática</li>
+         <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> Ciências Naturais</li>
+         <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> História e Geografia</li>
+        </ul>
+       </div>
+      </div><!-- 3º Ciclo -->
+      <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-xl">
+       <div class="h-4 bg-gradient-to-r from-purple-400 to-violet-500"></div>
+       <div class="p-8">
+        <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mb-6"><span class="text-3xl">🎓</span>
+        </div>
+        <h3 class="font-display text-2xl text-gray-800 mb-2">3º Ciclo</h3>
+        <p class="text-purple-500 font-semibold mb-4">7ª à 9ª Classe</p>
+        <ul class="space-y-3 text-gray-600">
+         <li class="flex items-center gap-2"><span class="text-purple-400">✓</span> Física e Química</li>
+         <li class="flex items-center gap-2"><span class="text-purple-400">✓</span> Biologia</li>
+         <li class="flex items-center gap-2"><span class="text-purple-400">✓</span> Inglês</li>
+         <li class="flex items-center gap-2"><span class="text-purple-400">✓</span> Educação Física</li>
+        </ul>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Atividades -->
+   <section class="py-20 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+     <h2 class="font-display text-4xl text-center gradient-text mb-4">Atividades Extracurriculares 🎨</h2>
+     <p class="text-gray-500 text-center mb-12 text-lg">Desenvolvimento completo dos nossos alunos</p>
+     <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+      <div class="card-hover bg-gradient-to-br from-red-50 to-orange-50 rounded-2xl p-6 text-center"><span class="text-5xl mb-4 block">⚽</span>
+       <h4 class="font-bold text-gray-700">Desporto</h4>
+      </div>
+      <div class="card-hover bg-gradient-to-br from-blue-50 to-cyan-50 rounded-2xl p-6 text-center"><span class="text-5xl mb-4 block">🎵</span>
+       <h4 class="font-bold text-gray-700">Música</h4>
+      </div>
+      <div class="card-hover bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-6 text-center"><span class="text-5xl mb-4 block">🎭</span>
+       <h4 class="font-bold text-gray-700">Teatro</h4>
+      </div>
+      <div class="card-hover bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-6 text-center"><span class="text-5xl mb-4 block">🖼️</span>
+       <h4 class="font-bold text-gray-700">Artes</h4>
+      </div>
+      <div class="card-hover bg-gradient-to-br from-yellow-50 to-amber-50 rounded-2xl p-6 text-center"><span class="text-5xl mb-4 block">💻</span>
+       <h4 class="font-bold text-gray-700">Informática</h4>
+      </div>
+      <div class="card-hover bg-gradient-to-br from-indigo-50 to-violet-50 rounded-2xl p-6 text-center"><span class="text-5xl mb-4 block">📚</span>
+       <h4 class="font-bold text-gray-700">Biblioteca</h4>
+      </div>
+      <div class="card-hover bg-gradient-to-br from-teal-50 to-cyan-50 rounded-2xl p-6 text-center"><span class="text-5xl mb-4 block">🔬</span>
+       <h4 class="font-bold text-gray-700">Ciências</h4>
+      </div>
+      <div class="card-hover bg-gradient-to-br from-rose-50 to-pink-50 rounded-2xl p-6 text-center"><span class="text-5xl mb-4 block">💃</span>
+       <h4 class="font-bold text-gray-700">Dança</h4>
+      </div>
+     </div>
+    </div>
+   </section><!-- Contato -->
+   <section id="contato" class="py-20 px-4 hero-pattern text-white">
+    <div class="max-w-6xl mx-auto">
+     <h2 class="font-display text-4xl text-center mb-4">Entre em Contato 📞</h2>
+     <p class="text-blue-200 text-center mb-12 text-lg">Estamos prontos para atendê-lo</p>
+     <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white/10 backdrop-blur rounded-3xl p-8 text-center">
+       <div class="w-16 h-16 bg-amber-400 rounded-full flex items-center justify-center mx-auto mb-6"><span class="text-3xl">📍</span>
+       </div>
+       <h3 class="font-display text-xl mb-2">Endereço</h3>
+       <p id="contact-address" class="text-blue-100">Chão de Papel Varela, Bissau, Guiné-Bissau</p>
+      </div>
+      <div class="bg-white/10 backdrop-blur rounded-3xl p-8 text-center">
+       <div class="w-16 h-16 bg-amber-400 rounded-full flex items-center justify-center mx-auto mb-6"><span class="text-3xl">📱</span>
+       </div>
+       <h3 class="font-display text-xl mb-2">Telefone</h3>
+       <p id="contact-phone" class="text-blue-100">+245 66 123 456</p>
+      </div>
+      <div class="bg-white/10 backdrop-blur rounded-3xl p-8 text-center">
+       <div class="w-16 h-16 bg-amber-400 rounded-full flex items-center justify-center mx-auto mb-6"><span class="text-3xl">✉️</span>
+       </div>
+       <h3 class="font-display text-xl mb-2">Email</h3>
+       <p id="contact-email" class="text-blue-100">info@patricelumumba.gw</p>
+      </div>
+     </div>
+     <div class="mt-12 text-center">
+      <p class="text-blue-200 mb-4">Horário de Funcionamento</p>
+      <p class="font-display text-2xl text-amber-300">Segunda a Sexta: 7h30 - 19h00</p>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="bg-slate-900 text-white py-10 px-4">
+    <div class="max-w-6xl mx-auto text-center">
+     <div class="flex justify-center gap-2 mb-6">
+      <div class="w-12 h-12 bg-amber-400 rounded-full flex items-center justify-center">
+       <svg viewbox="0 0 64 64" class="w-8 h-8"><path d="M32 12 L36 24 H28 Z" fill="#1e40af" /> <rect x="28" y="24" width="8" height="16" fill="#1e40af" />
+       </svg>
+      </div>
+     </div>
+     <p class="font-display text-xl mb-2">Escola Ensino Básico Patrice Lumumba</p>
+     <p class="text-slate-400 mb-6">Educando para o Futuro desde 1999 🇬🇼</p>
+     <div class="flex justify-center gap-4 mb-6"><span class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center cursor-pointer hover:bg-blue-500 transition-colors">📘</span> <span class="w-10 h-10 bg-pink-600 rounded-full flex items-center justify-center cursor-pointer hover:bg-pink-500 transition-colors">📷</span> <span class="w-10 h-10 bg-sky-500 rounded-full flex items-center justify-center cursor-pointer hover:bg-sky-400 transition-colors">🐦</span>
+     </div>
+     <p class="text-slate-500 text-sm">© 2026 Escola Ensino Básico Patrice Lumumba. Todos os direitos reservados.</p>
+    </div>
+   </footer>
+  </div>
+  <script>
+    const defaultConfig = {
+      school_name: 'Escola Ensino Básico Patrice Lumumba',
+      school_slogan: 'Educando para o Futuro 📚',
+      welcome_title: 'Bem-vindos à Nossa Escola! 🎓',
+      welcome_text: 'Uma instituição dedicada à formação integral de crianças e jovens do 1º ao 9º ano, preparando cidadãos conscientes e preparados para os desafios do futuro.',
+      contact_phone: '+245 66 123 456',
+      contact_email: 'info@patricelumumba.gw',
+      contact_address: 'Chão de Papel Varela, Bissau, Guiné-Bissau',
+      primary_color: '#1e3a8a',
+      secondary_color: '#fbbf24',
+      text_color: '#1f2937',
+      font_family: 'Nunito',
+      font_size: 16
+    };
+
+    let config = { ...defaultConfig };
+
+    async function onConfigChange(cfg) {
+      config = { ...defaultConfig, ...cfg };
+      
+      // Update text content
+      document.getElementById('school-name').textContent = config.school_name || defaultConfig.school_name;
+      document.getElementById('school-slogan').textContent = config.school_slogan || defaultConfig.school_slogan;
+      document.getElementById('welcome-title').textContent = config.welcome_title || defaultConfig.welcome_title;
+      document.getElementById('welcome-text').textContent = config.welcome_text || defaultConfig.welcome_text;
+      document.getElementById('contact-phone').textContent = config.contact_phone || defaultConfig.contact_phone;
+      document.getElementById('contact-email').textContent = config.contact_email || defaultConfig.contact_email;
+      document.getElementById('contact-address').textContent = config.contact_address || defaultConfig.contact_address;
+      
+      // Apply font
+      const fontFamily = config.font_family || defaultConfig.font_family;
+      document.body.style.fontFamily = `${fontFamily}, sans-serif`;
+      
+      // Apply font size scaling
+      const baseSize = config.font_size || defaultConfig.font_size;
+      document.documentElement.style.fontSize = `${baseSize}px`;
+    }
+
+    function mapToCapabilities(cfg) {
+      return {
+        recolorables: [
+          {
+            get: () => cfg.primary_color || defaultConfig.primary_color,
+            set: (value) => {
+              cfg.primary_color = value;
+              window.elementSdk.setConfig({ primary_color: value });
+            }
+          },
+          {
+            get: () => cfg.secondary_color || defaultConfig.secondary_color,
+            set: (value) => {
+              cfg.secondary_color = value;
+              window.elementSdk.setConfig({ secondary_color: value });
+            }
+          },
+          {
+            get: () => cfg.text_color || defaultConfig.text_color,
+            set: (value) => {
+              cfg.text_color = value;
+              window.elementSdk.setConfig({ text_color: value });
+            }
+          }
+        ],
+        borderables: [],
+        fontEditable: {
+          get: () => cfg.font_family || defaultConfig.font_family,
+          set: (value) => {
+            cfg.font_family = value;
+            window.elementSdk.setConfig({ font_family: value });
+          }
+        },
+        fontSizeable: {
+          get: () => cfg.font_size || defaultConfig.font_size,
+          set: (value) => {
+            cfg.font_size = value;
+            window.elementSdk.setConfig({ font_size: value });
+          }
+        }
+      };
+    }
+
+    function mapToEditPanelValues(cfg) {
+      return new Map([
+        ['school_name', cfg.school_name || defaultConfig.school_name],
+        ['school_slogan', cfg.school_slogan || defaultConfig.school_slogan],
+        ['welcome_title', cfg.welcome_title || defaultConfig.welcome_title],
+        ['welcome_text', cfg.welcome_text || defaultConfig.welcome_text],
+        ['contact_phone', cfg.contact_phone || defaultConfig.contact_phone],
+        ['contact_email', cfg.contact_email || defaultConfig.contact_email],
+        ['contact_address', cfg.contact_address || defaultConfig.contact_address]
+      ]);
+    }
+
+    // Initialize SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities,
+        mapToEditPanelValues
+      });
+    }
+
+    // Smooth scroll for navigation
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c7c8aede2e67d8b',t:'MTc3MDA2NTIzNi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
